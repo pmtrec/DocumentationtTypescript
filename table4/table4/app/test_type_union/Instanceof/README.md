@@ -1,0 +1,1 @@
+L'opérateur instanceof en TypeScript vérifie si un objet est une instance d'une classe spécifiée ou d'une fonction constructeur au moment de l'exécution. Il retourne une valeur booléenne: «true» si l'objet est une instance du type, et "faux" sinon, assurant une vérification de type robuste pendant l'exécution.

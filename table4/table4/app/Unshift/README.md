@@ -1,0 +1,1 @@
+En TypeScript, la méthode unshift() permet d'ajouter un ou plusieurs éléments au début d'un tableau. Elle modifie le tableau original en insérant les nouveaux éléments avant tous les éléments existants. La méthode unshift() renvoie la nouvelle longueur du tableau après l'ajout des éléments. 

@@ -1,0 +1,1 @@
+En TypeScript, typeof est un opérateur de type qui permet d’obtenir le type d’une variable, d’un objet ou d’une fonction, et de l’utiliser pour créer de nouveaux types cohérents avec les structures déjà définies dans le code.
